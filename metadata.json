@@ -1,0 +1,6 @@
+{
+  "name": "Hum Luxo | Moda Feminina",
+  "description": "Moda feminina cuidadosamente escolhida para você se sentir confiante em qualquer ocasião.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
